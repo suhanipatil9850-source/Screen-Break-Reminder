@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medicine Reminder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Medicine Reminder</h1>
+    <p class="subtitle">Add your medicine and time. Keep this page open to get reminders.</p>
+
+    <form id="medicine-form" class="card">
+      <label for="name">Medicine Name</label>
+      <input id="name" type="text" required placeholder="e.g., Vitamin C" />
+
+      <label for="time">Time (24-hour)</label>
+      <input id="time" type="time" required />
+
+      <button type="submit">Add Reminder</button>
+    </form>
+
+    <section class="card">
+      <h2>Today's Reminders</h2>
+      <ul id="reminder-list"></ul>
+      <p id="empty-state">No reminders yet.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
